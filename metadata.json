@@ -1,0 +1,6 @@
+{
+  "name": "Secure Banking Vault",
+  "description": "Zero-knowledge encrypted banking account vault backed by individual AES-256-GCM JSON files in Google Drive with offline IndexedDB caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
